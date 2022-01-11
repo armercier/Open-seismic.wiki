@@ -17,6 +17,10 @@ In this wiki page you will find details about the Open-seismic project goals, de
 There are multiple Workers (capsule) but only one master uphole.
 
 ## Design guidelines
+This basic software is the first prototype of the control software. Only the essentials functions are implemented. This software looks at doing 2 things in particular:
+
+- Ease of use and high-level function to operate the system [main.py and mainMaster]
+- High-speed acquisition of seismic signal from the ADC (32 kHz) [mainSlave]
 
 ![software scheme](https://github.com/armercier/Open-seismic/blob/main/software.png)
 
