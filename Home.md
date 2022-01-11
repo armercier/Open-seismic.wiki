@@ -42,7 +42,7 @@ This basic software is the first prototype of the control software. Only the ess
  - If the trigger is detected, a signal is sended to the slaves and the trigerred state is turned off
 - If the harvest data command is detected the flag waitForData is activated
 
-The script uses the functions of the _command_ librairy to communcate with the slaves. Whwn the master waits for a slave responses the function _readCommand_ of the _command_ librairy is used to read the command type from the slave.
+The script uses the functions of the _command_ librairy to communicate with the slaves. When the master waits for a slave response the function _readCommand_ of the _command_ librairy is used to detect the incoming command type from the slave.
 
 ## mainSlave
  
