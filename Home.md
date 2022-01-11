@@ -3,7 +3,7 @@
 # Welcome to the Open-seismic wiki!
 In this wiki page you will find details about the Open-seismic project goals, design guidelines and current stage of developement. The details about the librairy used in the projects can be found in the _command_ and _ad7768_ pages.
 
-## What
+# What
 
  The Open Seismic hardware initiative is to design an open source VSP tool that is modular and can be reused or adapted by other research group for their purposes. This repo is hosting the software required to operate the electronics of the VSP tools. In particular the systems in composed of :
 
@@ -16,7 +16,7 @@ In this wiki page you will find details about the Open-seismic project goals, de
 
 There are multiple Workers (capsule) but only one master uphole.
 
-## Design guidelines
+# Design guidelines
 This basic software is the first prototype of the control software. Only the essentials functions are implemented. This software looks at doing 2 things in particular:
 
 - Ease of use and high-level function to operate the system [main.py and mainMaster]
@@ -24,7 +24,7 @@ This basic software is the first prototype of the control software. Only the ess
 
 ![software scheme](https://github.com/armercier/Open-seismic/blob/main/software.png)
 
-## Main elements in master scripts:
+# Main elements in master scripts:
 
 - mainSlave
 - mainMaster
