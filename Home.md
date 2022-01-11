@@ -24,9 +24,16 @@ This basic software is the first prototype of the control software. Only the ess
 
 ![software scheme](https://github.com/armercier/Open-seismic/blob/main/software.png)
 
-# Main elements in master scripts:
+# Principal elements in master scripts:
 
-- mainSlave
-- mainMaster
-- main.py
+## main.py
+- Read the input of the terminal
+  - arm
+  - harvest
+  - exit
+- Transform the data from 24 bits to voltage. The values are hardcoded
+- plot the results of the the harvested data (only 2 slaves for now)
+
+
+
 
