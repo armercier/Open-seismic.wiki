@@ -35,5 +35,15 @@ This basic software is the first prototype of the control software. Only the ess
 - plot the results of the the harvested data (only 2 slaves for now)
 
 
+## mainMaster
 
+- Read the serial from PC and read the command
+ - If the arm command is detect the trigger interrupt is activated
+ - If the trigger is detected, a signal is sended to the slaves and the trigerred state is turned off
+- If the harvest data command is detected the flag waitForData is activated
+
+The script uses the functions of the _command_ librairy to communcate with the slaves. Whwn the master waits for a slave responses the function _readCommand_ of the _command_ librairy is used to read the command type from the slave.
+
+## mainSlave
+ 
 
