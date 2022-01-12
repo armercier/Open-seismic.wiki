@@ -1,4 +1,4 @@
-# Homemade librairy to configure ad7768 with arduino SPI
+**Homemade librairy to configure ad7768 with arduino SPI**
 
 This librairy is adapted from the original ad7768 librairy from [Analog device ad7768](https://github.com/analogdevicesinc/no-OS/blob/master/drivers/adc/ad7768/ad7768.c). It implements the same logic but adapted with he arduino SPI function.
 
