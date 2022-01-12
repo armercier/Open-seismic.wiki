@@ -8,7 +8,7 @@ All function use a command object to transfer data:
     typedef int commandDef;
 
     typedef struct {
-	commandType type;
+        commandType type;
         commandDef  def;
         int        status;
         int         adcConfig;
