@@ -16,7 +16,7 @@ All functions are based on a _ad7768_chip_ object:
 This object contains a list parameters of a type enum. This makes it easier and cleaner when configuring a new chip. For exemple, in the declaration of a new chip, one can decide to set the power mode to only theses values:
 
     typedef enum {
-	AD7768_ECO = 0,
+        AD7768_ECO = 0,
 	AD7768_MEDIAN = 2,
 	AD7768_FAST = 3,
     } ad7768_power_mode;
