@@ -1,7 +1,7 @@
 ![GiGUL](https://github.com/armercier/Open-seismic/blob/main/GIGul.png)
 
 # Welcome to the Open-seismic wiki!
-In this wiki page you will find details about the Open-seismic project goals, design guidelines and current stage of developement. The details about the librairy used in the projects can be found in the _command_ and _ad7768_ pages.
+In this wiki page you will find details about the Open-seismic project goals, design guidelines and current stage of developement. The details about the librairy used in the projects can be found in the [command](https://github.com/armercier/Open-seismic/wiki/command-librairy) and [ad7768](https://github.com/armercier/Open-seismic/wiki/ad7768-librairy) pages.
 
 # What
 
