@@ -45,5 +45,13 @@ This basic software is the first prototype of the control software. Only the ess
 The script uses the functions of the _command_ librairy to communicate with the slaves. When the master waits for a slave response the function _readCommand_ of the _command_ librairy is used to detect the incoming command type from the slave.
 
 ## mainSlave
- 
+- configures the adc with the seismic configuration
+- Read the serial port of the rs-485 communication line
+- Sort the command type with _readCommand_ function
+- If armed is detected the interrupt for the clock and for the drdy is activated. The status ready to trig is then activated so the serial port is checked for a new command
+- Once the ready to trig flag is true, the scripts only waits for a 't' on the serial port. When it sees it, it activated the triggered_state to true and the acquisition time is set to 0. This previous block of code is under a nointerrupt condition.
+- When a drdy interrupt is detected the clck count is set to 0.
+- the read_ISR function is called every clck count the register the data in a pre defined vector (bianary_data)
+- At the 33 clck count the data_packet_ready flag is activated and the data is transformed form bit to integer
+- The interrupt are then disable and the triggered status and ready to trig status are set to false.
 
