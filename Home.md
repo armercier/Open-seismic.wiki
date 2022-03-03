@@ -29,10 +29,11 @@ This basic software is the first prototype of the control software. Only the ess
 ## main.py
 - Read the input of the terminal
   - arm
-  - harvest X
+  - harvestX
   - exit
 - Transform the data from 24 bits to voltage. The values are hardcoded
 - plot the results of the the harvested data (only 2 slaves for now)
+The X is the value of the worker you wish to harvest
 
 
 ## mainMaster
